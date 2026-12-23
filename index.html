@@ -28,7 +28,7 @@
       <div class="header-text">
         <p class="intro-text">Hi, I'm</p>
         <h1 class="name">Brigit Melbride</h1>
-        <p class="title">Data Scientist | AI & Machine Learning</p>
+        <p class="title">Data Scientist | AI Engineer</p>
 
 
       </div>
@@ -45,7 +45,7 @@
           <h1 class="sub-title">About Me</h1>
           <p>I am a Data Science graduate from Meru University of Science and Technology. My background includes data analysis, machine learning and software development, and I enjoy working on projects that involve using data and technology to solve practical problems.</p>
             <br>
-          <p>Through internships, hackathons and personal projects, I have gained experience working with data, developing machine learning models, building dashboards and contributing to software applications. I have worked on projects in areas such as education, environmental conservation and emergency management.<br><br>I am continuing to develop my skills, with a particular interest in AI engineering, while also exploring opportunities in data science and analytics.</p>
+          <p>Through internships, hackathons and personal projects, I have gained experience working with data, developing machine learning models, building dashboards and contributing to software applications. My projects have covered areas such as education, environmental conservation and emergency management.<br><br>I am continuing to develop my skills, with a particular interest in AI engineering, while also exploring opportunities in data science and analytics.</p>
           <div class="tab-titles">
             <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
             <p class="tab-links" onclick="opentab('experience')">Experience </p>
@@ -55,17 +55,22 @@
           </div>
           <div class="tab-contents active-tab" id="skills">
             <ul>
-              <li><span>Programming Languages</span><br>Python, R</li>
-              <li><span>Data Analysis and Manipulation</span><br>SQL, Pandas, NumPy, Microsoft Excel</li>
-              <li><span>Data Visualization</span><br>Power BI, Matplotlib, Seaborn</li>
-              <li><span>Machine Learning</span><br>Scikit-learn, Predictive Modelling, Machine Learning Algorithms</li>
-              <li><span>Backend Development</span><br>Django, FastAPI, REST APIs</li>
-              <li><span>Tools and Technologies</span><br>Git, SPSS, Azure, LangChain, RAG, LLM applications</li>
+              <li><span>Programming &amp; Data</span><br>Python, R, SQL, Pandas, NumPy</li>
+              <li><span>Data Visualization &amp; Dashboards</span><br>Matplotlib, Seaborn, Power BI, Excel</li>
+              <li><span>Machine Learning</span><br>Scikit-learn, Predictive Modelling</li>
+              <li><span>AI &amp; LLM Applications</span><br>LangChain, RAG, LLM Applications</li>
+              <li><span>Web Development &amp; APIs</span><br>FastAPI, React, REST APIs, HTML/CSS, Database Integration</li>
+              <li><span>Tools &amp; Technologies</span><br>Git, Docker, Azure (Basic), SPSS</li>
             </ul>
           </div>
 
           <div class="tab-contents" id="experience">
   <ul>
+    <li>
+      <span>Data Analyst Intern &amp; Communications Coordinator – Data Ladder Africa</span><br>
+      Cleaned, prepared and analysed data using Microsoft Excel and Python for reporting and decision-making. Developed interactive Power BI dashboards to visualise application, assessment and admission data. Coordinated communication between mentors, mentees and the program team, including newsletters, updates and online learning sessions.
+    </li>
+
     <li>
       <span>Chandaria Sha & Associates LLP</span><br>
       Contribute to AI, data processing, and analytics work for financial audit workflows, including data quality and validation tasks.
@@ -79,11 +84,6 @@
     <li>
       <span>Kenya Forestry Research Institute (KEFRI)</span><br>
       Worked with research survey data, using SPSS and Excel for data preparation, analysis and reporting.
-    </li>
-
-    <li>
-      <span>Everything Data</span><br>
-      As Communications Coordinator, coordinate communication between mentors, mentees and the programme team, share class schedules, reminders and updates, and help prepare newsletters and announcements. As X-Space Co-host, co-host discussions on data science topics, assist with moderating conversations and encourage audience participation. I also participate in hackathons and work on personal and academic projects involving data science, machine learning, AI and software development.
     </li>
   </ul>
 </div>
@@ -143,6 +143,15 @@
       <h1 class="sub-title">My Projects</h1>
       <div class="work-list">
         <div class="work">
+          <img src="images/shuleguide.jpeg" class="shuleguide-shot">
+          <div class="layer">
+            <h3>ShuleGuide AI</h3>
+            <p>An AI-powered chatbot that helps CBC and KCSE learners explore academic pathways, career options, universities, TVETs, and short courses.
+            The system uses curriculum and career guidance resources to provide personalized recommendations based on a learner's interests and goals.</p>
+              <a href="https://shuleguideai.vercel.app/"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
           <img src="images/msituguard.png" class="msituguard-shot">
           <div class="layer">
             <h3>MsituGuard</h3>
@@ -159,15 +168,6 @@
               I contribute to the AI and data processing components, including schema detection, data cleaning, 
               financial analysis, and trial balance validation to support audit workflows.</p>
               <a href="https://github.com/Melbride/Audit-AI"><i class="fa-solid fa-up-right-from-square"></i></a>
-          </div>
-        </div>
-        <div class="work">
-          <img src="images/shuleguide.jpeg" class="shuleguide-shot">
-          <div class="layer">
-            <h3>ShuleGuide AI</h3>
-            <p>An AI-powered chatbot that helps CBC and KCSE learners explore academic pathways, career options, universities, TVETs, and short courses.
-            The system uses curriculum and career guidance resources to provide personalized recommendations based on a learner's interests and goals.</p>
-              <a href="https://shuleguideai.vercel.app/"><i class="fa-solid fa-up-right-from-square"></i></a>
           </div>
         </div>
         <div class="work">
@@ -252,6 +252,20 @@
   }
   function closemenu(){
     sidemenu.style.right = "-200px"
+  }
+</script>
+
+<script>
+  if (window.matchMedia("(max-width: 600px)").matches) {
+    document.querySelectorAll(".work").forEach(function (card) {
+      card.addEventListener("click", function (event) {
+        if (event.target.closest("a")) return;
+        document.querySelectorAll(".work.mobile-open").forEach(function (openCard) {
+          if (openCard !== card) openCard.classList.remove("mobile-open");
+        });
+        card.classList.toggle("mobile-open");
+      });
+    });
   }
 </script>
 
