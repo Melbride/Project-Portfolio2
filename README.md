@@ -2,11 +2,11 @@
 
 Welcome to my personal portfolio website.
 
-This portfolio showcases my background in Data Science and highlights the projects, internships, and technical skills I have developed through academic work, internships, hackathons, and personal projects.
+This portfolio showcases my professional background, technical skills, projects, and experience in technology, with a focus on AI application development and software engineering.
 
 ## About Me
 
-I have experience in Data Science, Machine Learning, and AI-powered applications, with a growing interest in AI engineering. I enjoy building practical solutions that use data and technology to solve real-world problems while continuing to expand my knowledge in artificial intelligence, machine learning, and software development.
+I have a background in Data Science and focus on building AI-powered applications and software solutions. I enjoy working across the development process, from backend development and data processing to integrating AI capabilities into practical applications. I am particularly interested in AI engineering and developing solutions that address real-world problems.
 
 ## What You'll Find
 
